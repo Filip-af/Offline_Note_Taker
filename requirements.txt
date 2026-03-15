@@ -1,0 +1,28 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Offline Audio Transcriber — Python dependencies
+#  Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Audio capture ─────────────────────────────────────────────────────────────
+# pyaudiowpatch is a patched PyAudio with WASAPI loopback support for Windows.
+# Must be installed from PyPI (not standard pyaudio).
+pyaudiowpatch>=0.2.12
+
+# ── Numerical processing ──────────────────────────────────────────────────────
+numpy>=1.24
+
+# ── Transcription (choose one or both) ───────────────────────────────────────
+# Option A — faster-whisper (recommended for accuracy, ~500 MB model)
+faster-whisper>=1.0.0
+
+# Option B — vosk (lower latency, ~50 MB model, less accurate)
+# Uncomment to enable:
+# vosk>=0.3.45
+
+# ── Optional: noise reduction ─────────────────────────────────────────────────
+# Uncomment if you enable noise reduction in settings:
+# noisereduce>=3.0.0
+# scipy>=1.11
+
+# ── Standard library only needed for storage (sqlite3, json, pathlib) ────────
+# No extra packages required.
